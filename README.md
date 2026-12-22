@@ -62,3 +62,4 @@ Set Pre-Delay before you touch Decay. A short delay in the tens of milliseconds 
 Arturia and Rev Lx 24 are trademarks of their respective owner. This page is an independent write-up and is not affiliated with or endorsed by the vendor. Behaviour and availability can vary by version and host.
 
 <!-- m:9eea312fff -->
+
